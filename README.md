@@ -101,7 +101,7 @@ Errors come back as JSON `{ "error": "..." }`:
 
 | Page | File | Data from API |
 |------|------|---------------|
-| Landing (Figma) | `index.html` | Car-category cards (counts and "from" prices), featured car card, hero price callout |
+| Landing (Figma) | `index.html` | Car-category cards (count of cars in each category) and the fleet-size badge |
 | Car listing | `results.html` | All vehicles with filters and sort (`GET /api/vehicles`) |
 | Car details | `vehicle.html?id=…` | One vehicle on its own page |
 | Booking form | `plan.html` → `summary.html` | Creates a booking (`POST /api/bookings`) |
